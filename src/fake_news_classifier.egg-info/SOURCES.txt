@@ -1,0 +1,9 @@
+README.md
+pyproject.toml
+src/fake_news/__init__.py
+src/fake_news/data/cleaning.py
+src/fake_news_classifier.egg-info/PKG-INFO
+src/fake_news_classifier.egg-info/SOURCES.txt
+src/fake_news_classifier.egg-info/dependency_links.txt
+src/fake_news_classifier.egg-info/top_level.txt
+tests/test_cleaning.py

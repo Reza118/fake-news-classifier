@@ -1,0 +1,15 @@
+features:
+  use_title: true
+  use_text: true
+  use_subject: false
+
+preprocessing:
+  text_cleaning: minimal
+  remove_stopwords: false
+
+model:
+  type: tfidf_logistic_regression
+
+evaluation:
+  test_size: 0.2
+  random_state: 42
